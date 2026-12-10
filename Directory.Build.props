@@ -4,7 +4,3 @@
     <AnalysisLevel>8.0</AnalysisLevel>
   </PropertyGroup>
 </Project>
-root = true
-
-[*.cs]
-dotnet_diagnostic.CA1822.severity = error
